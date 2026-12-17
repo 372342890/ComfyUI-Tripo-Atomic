@@ -1,0 +1,6 @@
+jsonschema>=4.18,<5
+Pillow>=10
+numpy>=1.24
+trimesh>=4,<5
+pyrender==0.1.45
+PyOpenGL>=3.1.0
