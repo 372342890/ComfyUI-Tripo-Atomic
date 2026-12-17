@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+!.env.example
+output/
+*.glb
+*.webp
+*receipt*.json
+*tenant*key*
+*cookie*
+.model-account.json
